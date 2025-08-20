@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+  <style>
+     .p{ 
+        font-family: Arial ;
+    }
+     
+
+    .video-subscribtion {
+      font-size: 24px;
+        background-color: rgb(19, 12, 117);
+        color:  rgb(255, 255, 255);
+        margin-bottom: 50px;
+        text-align: center;
+        padding-top: 18px;
+        padding-bottom:  18px;
+        text-decoration: none;
+        
+    }
+  
+    .span-example {
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        text-decoration: none; 
+        cursor: pointer;
+    }
+    .span-example:hover {
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    header {
+        background-color: rgb( 19, 12, 117);
+        color: white;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    section {
+        margin: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+    }
+    .video-title {
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+        width: 600px;
+        font-size: 14px;
+        margin-left: 20px;
+      
+    }
+    .Submit-button { 
+        background-color: white;
+        color: rgb(70, 70, 199);
+        border-radius: 5px;
+        border-color: rgb(70, 70, 212);
+        border-style: solid;
+        width: 109px;
+        height: 50px; 
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 1s, color 1s;
+    }
+    .Submit-button:hover {
+      background-color:  rgb(70, 70, 212);
+        color: white;
+
+       
+    }
+
+    .Submit-button:active {
+        opacity: 0.6;
+    }
+      
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        border: 1px solid #180b7a;
+        background-color: #130e72;
+        color: #ffffff;
+
+
+    }
+
+    th, td {
+
+        padding: 8px;
+        text-align: left;
+    }
+    tr:nth-child(even) {background-color: #1818a4;}
+    .video-paragraph {
+     font-weight: bold;  
+     font-size: 34px;
+     width: 700px;
+     margin-bottom: 10px;
+     color: #000;
+     margin-left: 40px;
+    }
+    .word {
+        font-size: 24px;
+        font-weight: bold;
+        color: #000;
+        margin-left: 20px;
+    }
+
+  </style>
+
+   
+</head>
+<body>
+    <header>
+     <h1> 🌌Space Exploration</h1>
+     <nav>
+        <a href="about">About space</a>|
+        <a href="plants">Plants</a>|
+        <a href="gallery ">Gallery</a>|
+        <a href="contacts">contact us</a>|
+     </nav>
+     <hr>
+    </header>
+    <p class="word">Earth Science</p>
+    <p class="video-paragraph ">Explore our changing planet</p>
+
+    <p class="video-title">For more than 50 years, NASA satellites have provided data on Earth’s land,
+     water, air, temperature, and climate. NASA’s Earth Information Center allows
+     visitors to see how our planet is changing in six key areas: sea level rise 
+     and coastal impacts, health and air quality, wildfires, greenhouse gases,
+      sustainable energy, and agriculture.
+    </p>
+    <p class="word"> Earth Information Centerabout</p>
+
+
+    <section id ="about">
+        <h2>About space</h2>
+        <p  class="video-title">
+            Space is the vast, seemingly infinite expanse that exists
+             beyond the Earth's atmosphere.
+             It is a place full of mysteries, planets, stars, galaxies, and black holes.
+        </p>
+         <img src="c:\Users\user\Downloads\download (1).jfif" alt="about space image" width="100" length="100">
+    </section>
+    <hr>
+    <section id="plants">
+       <h2>plants in our system</h2>
+     <ol>
+       <li>Mercury </li>
+       <li>Venus</li>
+       <li>Earth</li>
+       <li>Mars</li>
+       <li>Jupiter</li>
+       <li>Saturn</li>
+       <li>Uranus</li>
+       <li>Neptune</li>
+     </ol>
+     <h3>plants Details</h3>
+     <table>
+           <tr>
+                <th>Planet</th>
+                <th>Distance from Sun</th>
+                <th>Moons</th>
+           </tr>
+
+               <tr>
+                  <td>mars</td>
+                  <td>227.9 Million Km</td>
+                 <td>2</td>
+
+                </tr>
+            
+                <tr>
+                    <td>Jupiter</td>
+                    <td>778.5 million Km</td>
+                    <td>95</td>
+                </tr>
+
+     </table>
+    </section>
+    <hr>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <ul>
+            <il>Crab Nebula <img src="c:\Users\user\Downloads\download (3).jfif" alt="Nebula" width="200" length="100"></il>
+            <il>Space shuttel <img src="c:\Users\user\Downloads\images (6).jfif" alt="space Shuttel" width="200" length="100"></il>
+            <il>Black Hole <img src="c:\Users\user\Downloads\images (7).jfif" alt="Black" width="200" length="100"></il>
+        </ul>
+    </section>
+<hr>
+<section id="contacts">
+    <h2>Contact Us</h2>
+    <form>
+        <label for="Name">Name</label><br>
+        <input type="text" id="Name" name="Name" required><br><br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+        <br><br>
+        <p class="Submit-button">
+            <button class=" Submit-button" > Submit</button>
+         </p> 
+    </form>
+</section>
+<hr>
+ <p class=" video-subscribtion">
+     @2025 Space Exploration.|To visit NASA
+    <span  class= "span-example"><a href="https://www.nasa.gov/"> Click here</a>
+    </span>
+</p>
+    
+</body>
+</html>
